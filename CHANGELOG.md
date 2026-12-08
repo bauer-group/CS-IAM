@@ -4,6 +4,16 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.17.60](https://github.com/bauer-group/CS-IAM/compare/v0.17.59...v0.17.60) (2026-12-08)
+
+### 🔧 Maintenance
+
+* **deps:** update base image postgres [skip ci] ([da129f9](https://github.com/bauer-group/CS-IAM/commit/da129f99767bc569140b67c1d60636f5c8db7d95))
+* update Dockerfile version to 0.17.59 ([17b704a](https://github.com/bauer-group/CS-IAM/commit/17b704a0fe84f8b7873e31121b564dabe9319e96))
+* update Dockerfile version to 0.17.59 ([4277de6](https://github.com/bauer-group/CS-IAM/commit/4277de63f0d0a0f03a993bf6f8a87ece20182279))
+* update Dockerfile version to 0.17.59 ([20fd863](https://github.com/bauer-group/CS-IAM/commit/20fd8633a3d8ab708b291a0aafb103405e92ff45))
+* update Dockerfile version to 0.17.59 ([fe5d9d4](https://github.com/bauer-group/CS-IAM/commit/fe5d9d48bc337cbf1917a3d7daab630213d4e32b))
+
 ## [0.17.59](https://github.com/bauer-group/CS-IAM/compare/v0.17.58...v0.17.59) (2026-12-03)
 
 ### 🔧 Maintenance
