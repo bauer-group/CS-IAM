@@ -4,6 +4,16 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.17.64](https://github.com/bauer-group/CS-IAM/compare/v0.17.63...v0.17.64) (2026-12-12)
+
+### 🔧 Maintenance
+
+* **deps:** update base image python-alpine [skip ci] ([d9e2830](https://github.com/bauer-group/CS-IAM/commit/d9e2830b3196b50f4774dd52869b4cc5e0a3d52b))
+* update Dockerfile version to 0.17.63 ([7851634](https://github.com/bauer-group/CS-IAM/commit/78516341d0830983db496fd2baa38bceffaf98eb))
+* update Dockerfile version to 0.17.63 ([a5202d4](https://github.com/bauer-group/CS-IAM/commit/a5202d40715504f8b10a71922ca9b378df82d1c8))
+* update Dockerfile version to 0.17.63 ([058f00b](https://github.com/bauer-group/CS-IAM/commit/058f00b3d680b7a901d9e220e7165dbaf320804c))
+* update Dockerfile version to 0.17.63 ([de05fa1](https://github.com/bauer-group/CS-IAM/commit/de05fa1eea1257d2220d1f4e8a1f568d31e69f4d))
+
 ## [0.17.63](https://github.com/bauer-group/CS-IAM/compare/v0.17.62...v0.17.63) (2026-12-11)
 
 ### 🔧 Maintenance
