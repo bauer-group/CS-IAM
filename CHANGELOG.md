@@ -4,6 +4,17 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.17.69](https://github.com/bauer-group/CS-IAM/compare/v0.17.68...v0.17.69) (2026-12-24)
+
+### 🔧 Maintenance
+
+* **deps:** update base image ep-zitadel-login [skip ci] ([30dd20d](https://github.com/bauer-group/CS-IAM/commit/30dd20de2493b3d6a70474aa1aa3ba0787949994))
+* **deps:** update base image zitadel [skip ci] ([08d2510](https://github.com/bauer-group/CS-IAM/commit/08d2510203239828014a7d88d30bb759218d453d))
+* update Dockerfile version to 0.17.68 ([d3202dd](https://github.com/bauer-group/CS-IAM/commit/d3202dde7df1acc7408a7e6291bb0924fb00c3cf))
+* update Dockerfile version to 0.17.68 ([991cc1f](https://github.com/bauer-group/CS-IAM/commit/991cc1f8f38f76028518eeb8f84870fa278abcbb))
+* update Dockerfile version to 0.17.68 ([be11841](https://github.com/bauer-group/CS-IAM/commit/be118419362c05f6a8a1c20bd48c98b94eb8cb7b))
+* update Dockerfile version to 0.17.68 ([70f54af](https://github.com/bauer-group/CS-IAM/commit/70f54af0c20188674e705c4648cec14de216ffdf))
+
 ## [0.17.68](https://github.com/bauer-group/CS-IAM/compare/v0.17.67...v0.17.68) (2026-12-18)
 
 ### 🔧 Maintenance
